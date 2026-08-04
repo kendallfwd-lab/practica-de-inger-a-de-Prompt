@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analizador de reseñas</title>
+  <link rel="stylesheet" href="../src/styles/styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="intro">
+      <span class="eyebrow">ANÁLISIS DE OPINIONES</span>
+      <h1>¿Qué dice tu cliente?</h1>
+      <p>Escribe una reseña para conocer su sentimiento, el motivo principal y una posible respuesta.</p>
+    </section>
+
+    <section class="review-card">
+      <label for="resena">Reseña del cliente</label>
+      <textarea
+        id="resena"
+        placeholder="Ej.: El producto llegó rápido y la calidad superó mis expectativas."
+      ></textarea>
+      <button type="button">Analizar →</button>
+    </section>
+
+    <section class="results">
+      <article class="result-card sentiment">
+        <div class="card-icon">☺</div>
+        <div>
+          <p class="card-label">Sentimiento</p>
+          <div class="result-content"></div>
+        </div>
+      </article>
+
+      <article class="result-card reason">
+        <div class="card-icon">✦</div>
+        <div>
+          <p class="card-label">Motivo</p>
+          <div class="result-content"></div>
+        </div>
+      </article>
+
+      <article class="result-card response">
+        <div class="card-icon">↗</div>
+        <div>
+          <p class="card-label">Respuesta sugerida</p>
+          <div class="result-content"></div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
